@@ -1,0 +1,7 @@
+# Exclude the source zip archive
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
